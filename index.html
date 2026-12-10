@@ -221,6 +221,10 @@
   .badge .bt{text-align:left;line-height:1.15;display:flex;flex-direction:column;gap:3px;}
   .badge .bt .s{font-size:11px;color:var(--ink3);}
   .badge .bt .l{font-size:17px;font-weight:600;color:var(--ink);letter-spacing:.3px;}
+  .weblink{margin-top:20px;font-size:14px;color:var(--ink2);}
+  .weblink a{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-left:8px;padding:0 18px;border:1px solid rgba(0,0,0,.42);border-radius:999px;font-size:15px;font-weight:600;color:var(--ink);background:rgba(255,255,255,.6);transition:border-color .15s;}
+  .weblink a,.weblink a:hover{text-decoration:none;}
+  .weblink a:hover{border-color:var(--ink);}
   .hint{margin-top:18px;font-size:13px;color:var(--ink2);}
 
   /* artwork stage — the full 禅圆 painting replaces the dark phone mock */
@@ -354,6 +358,7 @@
           <span class="bt"><span class="s">Android</span><span class="l">Google Play 下载</span></span>
         </a>
       </div>
+      <p class="weblink">不想安装？<a href="https://app.chanxilu.com">打开网页版 <span aria-hidden="true">→</span></a></p>
       <p class="hint">原文永久免费 · 不登录也能读</p>
 
       <div class="stage">
