@@ -66,6 +66,7 @@ figcaption { margin-top: 21px; font-size: 14px; letter-spacing: .28em; color: va
 .scan-code { position: absolute; z-index: 1; top: calc(100% + 10px); left: 50%; transform: translateX(-50%); background: white; box-shadow: 0 12px 42px rgba(0,0,0,.09); border: 1px solid var(--line); padding: 16px 20px 19px; border-radius: 16px; text-align: center; font-size: 14px }
 .scan-code img { display: block; margin-bottom: 5px }
 .scan-code small { color: var(--ink2) }
+#download-tip { max-width: 30em; margin-top: 14px; color: var(--ink2); font-size: 14px; text-align: left; text-wrap: pretty }
 .version { margin-top: 20px; font-variant-numeric: tabular-nums; font-size: 15px }
 .compat { color: var(--ink2); font-size: 14px; margin-top: 4px }
 summary { display: flex; list-style: none; align-items: center; justify-content: space-between; gap: 14px; min-height: 44px; font-weight: 550 }
@@ -127,6 +128,7 @@ footer span { margin-right: auto }
   .actions, .eyebrow { justify-content: center }
   .primary { width: min(100%, 315px) }
   .other { margin-top: 16px }
+  #download-tip { max-width: 315px; margin-inline: auto }
   .install-note, .verify, .verify summary, #status { margin-inline: auto }
   .verify p, .verify code { text-align: left }
   figure { width: min(78%, 310px) }

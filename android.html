@@ -31,7 +31,7 @@
         <button class="primary" id="retry" type="button" hidden>重新查询</button>
         <div class="offer" data-direct hidden>
           <div class="actions">
-            <a class="primary" id="apk" rel="noreferrer">
+            <a class="primary" id="apk" rel="noreferrer" aria-describedby="download-tip">
               <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/>
               </svg>
@@ -51,6 +51,7 @@
               </div>
             </details>
           </div>
+          <p id="download-tip">下载 APK 时，浏览器可能提示「文件可能有害」。请确认下载来自 <code>download.chanxilu.com</code>。若来源不符或浏览器提示检测到恶意软件，请勿安装。</p>
           <p class="version"><b id="version"></b> · <span id="size"></span> · <span id="published"></span></p>
           <p class="compat">适用于 Android 7.0 及以上版本</p>
           <aside class="install-note" aria-live="polite">
