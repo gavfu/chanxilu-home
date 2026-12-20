@@ -1,5 +1,17 @@
 {
   "schema": 1,
   "package": "com.chanxilu.direct",
-  "published": false
+  "published": true,
+  "version": "1.2.5",
+  "build": 14,
+  "min_sdk": 24,
+  "bytes": 104629561,
+  "sha256": "636f99ff8b3f72982b7d97f50496ead0acbb873ccdd76f11bab3f1576830094e",
+  "certificate_sha256": "527189506e1aa6a245cd10f7e31553deae0bd598ae7ba8c16b55529d1ebaca8a",
+  "notes": [
+    "缠习录 Android 官网版首次发布，支持邮箱登录，与其他版本同步阅读进度和会员权益。",
+    "阅读原文与留言，查看历史行情，听四种音色朗读。",
+    "新版可在「我的 → 设置 → 检查更新」中查看，下载后直接覆盖安装，无需卸载。"
+  ],
+  "published_at": "2026-12-20T08:46:23Z"
 }
