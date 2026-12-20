@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="referrer" content="no-referrer"/>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'"/>
+  <title>Android 官网版下载 · 缠习录</title>
+  <meta name="description" content="从缠习录官网下载 Android 安装包，查看版本、更新说明与校验信息。原文和留言免费阅读。"/>
+  <link rel="canonical" href="https://chanxilu.com/android"/>
+  <link rel="icon" href="assets/favicon.ico" sizes="any"/>
+  <link rel="stylesheet" href="assets/android.css"/>
+  <script defer src="assets/android-release.js"></script>
+</head>
+<body>
+  <header class="mast">
+    <nav class="wrap" aria-label="网站导航">
+      <a class="brand" href="/" aria-label="缠习录首页"><img src="assets/logo-seal.png" alt="" width="37" height="37"/><span><span class="chan">缠</span>习录</span></a>
+      <a href="https://app.chanxilu.com">网页版</a>
+      <a href="/support">帮助与支持</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="intro" aria-labelledby="headline">
+      <div>
+        <div class="eyebrow">缠习录<span aria-hidden="true"></span>安卓下载</div>
+        <h1 id="headline"><span lang="en">Android</span> 官网版</h1>
+        <p class="lead">免费读缠中说禅原文与留言。<br/>使用邮箱登录，同步书架上的阅读进度。</p>
+        <p role="status" id="status">正在查询官网版本…</p>
+        <noscript><p>请启用 JavaScript 以核对安装包，或用下方链接阅读。</p></noscript>
+        <button class="primary" id="retry" type="button" hidden>重新查询</button>
+        <div class="offer" data-direct hidden>
+          <div class="actions">
+            <a class="primary" id="apk" rel="noreferrer">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/>
+              </svg>
+              <span id="download-label">下载 APK</span>
+            </a>
+            <details class="scan">
+              <summary>
+                <svg width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                  <path d="M2 2h6v6H2zM12 2h6v6h-6zM2 12h6v6H2zM12 12v3h3v3h3M18 15v-3M12 17v2"/>
+                </svg>
+                手机扫码
+              </summary>
+              <div class="scan-code">
+                <img src="assets/android-page.svg" alt="缠习录官网版下载页二维码" width="158" height="158"/>
+                <p>用手机扫码打开本页</p>
+                <small>chanxilu.com/android</small>
+              </div>
+            </details>
+          </div>
+          <p class="version"><b id="version"></b> · <span id="size"></span> · <span id="published"></span></p>
+          <p class="compat">适用于 Android 7.0 及以上版本</p>
+          <aside class="install-note" aria-live="polite">
+            <strong id="install-title">已有官网版？无需卸载</strong>
+            <p id="install-next">下载后打开 APK，选择「更新」，保留阅读进度和设置。</p>
+            <p id="install-help" hidden>若提示签名冲突，请停止安装，保留原应用并<a href="/support#contact">联系客服</a>。</p>
+          </aside>
+          <details class="verify">
+            <summary>查看校验信息</summary>
+            <p>包名 <code>com.chanxilu.direct</code>，构建号 <span id="build"></span>。文件或签名不符时请勿安装。</p>
+            <div class="hash"><span>安装包 SHA-256</span><button type="button" data-copy="file-hash" data-name="安装包摘要" aria-label="复制安装包 SHA-256">复制</button></div>
+            <code id="file-hash"></code>
+            <div class="hash"><span>签名证书 SHA-256</span><button type="button" data-copy="signer" data-name="证书指纹" aria-label="复制签名证书 SHA-256">复制</button></div>
+            <code id="signer"></code>
+            <p role="status" id="copy-state"></p>
+          </details>
+        </div>
+        <p class="other">也可以使用<a href="https://app.chanxilu.com">网页版</a>或<a href="https://play.google.com/store/apps/details?id=com.chanxilu.chanxilu">Google Play 版</a></p>
+      </div>
+      <figure>
+        <img src="assets/czsc-main.webp" width="1120" height="1120" alt="圆形水墨画，题缠中说禅《满江红》"/>
+        <figcaption>万古长空 · 一朝风月</figcaption>
+      </figure>
+    </section>
+    <section class="row" data-direct hidden>
+      <h2>本次更新</h2>
+      <ul id="notes"></ul>
+    </section>
+    <section class="row" id="install" data-direct hidden>
+      <h2>安装与更新</h2>
+      <ol>
+        <li><h3>下载官网安装包</h3><p>用手机浏览器打开本页，点「下载 APK」。若聊天软件内无法下载，请换用系统浏览器。</p></li>
+        <li><h3>按系统提示安装</h3><p>打开已下载的文件，确认应用名为「缠习录·官网版」。如系统询问，可只给当前浏览器或文件管理器安装权限，完成后即可收回。请保留系统安全检查。</p></li>
+        <li><h3>更新时直接覆盖安装</h3><p>在「我的 → 设置 → 检查更新」查看新版本。请保留旧版再安装，避免丢失本地设置和未同步的进度。若系统提示签名冲突，请停止安装并<a href="/support#contact">联系客服</a>。</p></li>
+      </ol>
+    </section>
+    <section class="row faq">
+      <h2>常见问题</h2>
+      <div>
+        <details>
+          <summary>能和 Google Play 版一起用吗？</summary>
+          <p>可以。两版图标名称不同，安装后各自更新。登录同一账号即可使用已有会员权益，阅读进度在联网后同步。字体、下载缓存等本机设置和文件各自保留。原有商店订阅仍在原商店管理。</p>
+        </details>
+        <details>
+          <summary>如何找到我原来的账号？</summary>
+          <p>先在原设备「我的」记下缠号和登录邮箱，再在官网版用同一邮箱收验证码。登录后请核对缠号。若邮箱无法收信或缠号不一致，请先<a href="/support#contact">联系客服</a>。</p>
+        </details>
+        <details>
+          <summary>下载很慢，或文章迟迟打不开怎么办？</summary>
+          <p>缠习录的服务部署在海外，连接速度会随地区和网络状况变化。请确认网络可用，稍后重试，或切换到其他稳定的网络。下载中断后请回本页重新获取完整文件。</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>© 2026 缠习录</span>
+    <a href="/android-info">官网版服务与隐私说明</a>
+    <a href="/support#contact">联系我们</a>
+  </footer>
+</body>
+</html>

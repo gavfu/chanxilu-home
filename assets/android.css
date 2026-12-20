@@ -1,0 +1,147 @@
+@font-face {
+  font-family: "Zhi Mang Xing";
+  src: url("home-brush.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Home Serif";
+  src: url("home-serif.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+:root {
+  --paper: #FAFAFA;
+  --ink: #1F1F1F;
+  --ink2: #5C5C5C;
+  --ink3: #717171;
+  --line: rgba(0,0,0,.10);
+  --outline: rgba(0,0,0,.44);
+  --brand: #E31837;
+  --brand-hov: #CC1531;
+  --brand-press: #B8122C;
+  --brand-ink: #A81028;
+  --serif: "Home Serif", "Songti SC", "Noto Serif SC", serif;
+  font-family: "PingFang SC", "Noto Sans SC", system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body, h1, h2, h3, p, ol, ul, figure { margin: 0 }
+a { color: var(--brand-ink); text-underline-offset: .22em }
+a:hover { text-decoration-thickness: 2px }
+button, summary { cursor: pointer; color: var(--ink); font: inherit }
+button { background: none; border: none; padding: 0 }
+:focus-visible { outline: 2px solid var(--brand-ink); outline-offset: 5px; border-radius: 4px }
+.wrap { width: min(100% - 88px, 1056px); margin-inline: auto }
+.mast { border-bottom: 1px solid var(--line) }
+nav, footer { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; font-size: 14px }
+nav { min-height: 76px }
+nav a, footer a { min-height: 44px; display: inline-flex; align-items: center; text-decoration: none; color: var(--ink2) }
+nav a:hover, footer a:hover { text-decoration: underline; color: var(--ink) }
+.brand { margin-right: auto; gap: 10px; font: 30px/1 "Zhi Mang Xing", var(--serif); letter-spacing: 2.5px; color: var(--ink) }
+.brand:hover { text-decoration: none }
+.brand .chan { display: inline-block; transform: rotate(4.5deg); letter-spacing: 0; margin-right: 2.5px }
+.intro { display: grid; grid-template-columns: minmax(0, 1.06fr) minmax(0, 1fr); align-items: center; gap: 5%; padding-block: clamp(60px, 6.3vw, 93px) }
+.eyebrow { display: flex; align-items: center; gap: 12px; color: var(--ink2); letter-spacing: .18em; font-size: 14px }
+.eyebrow span { background: var(--brand); border-radius: 50%; width: 5px; height: 5px }
+h1, h2, figcaption { font-family: var(--serif); font-weight: 700; line-height: 1.35 }
+.intro h1 { margin-top: 13px; font-size: clamp(2.65rem, 5vw, 3.9rem); letter-spacing: .02em }
+.intro h1 span { letter-spacing: -.045em; font-family: Georgia, "Times New Roman", serif }
+.lead { margin-block: 17px 35px; font-size: clamp(1rem, 1.45vw, 1.15rem); line-height: 1.85; color: var(--ink2) }
+figure { text-align: center }
+figure img { display: block; width: 100%; max-width: 472px; height: auto; margin: auto }
+figcaption { margin-top: 21px; font-size: 14px; letter-spacing: .28em; color: var(--ink2) }
+#status { max-width: 22em; font-size: 17px; margin-bottom: 20px }
+.actions { display: flex; align-items: center; gap: 14px; flex-wrap: wrap }
+.primary, .scan summary { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 53px; text-decoration: none; font-weight: 600; border-radius: 9999px; font-size: 17px }
+.primary { background: var(--brand); color: white; border: 1px solid var(--brand-press); padding: 10px 42px }
+.primary:hover { background: var(--brand-hov) }
+.primary:active { background: var(--brand-press) }
+.scan { position: relative }
+.scan summary { padding: 10px 24px; font-size: 15px; border: 1px solid var(--outline) }
+.scan[open] summary, .scan summary:hover { border-color: var(--ink); background: white }
+.scan-code { position: absolute; z-index: 1; top: calc(100% + 10px); left: 50%; transform: translateX(-50%); background: white; box-shadow: 0 12px 42px rgba(0,0,0,.09); border: 1px solid var(--line); padding: 16px 20px 19px; border-radius: 16px; text-align: center; font-size: 14px }
+.scan-code img { display: block; margin-bottom: 5px }
+.scan-code small { color: var(--ink2) }
+.version { margin-top: 20px; font-variant-numeric: tabular-nums; font-size: 15px }
+.compat { color: var(--ink2); font-size: 14px; margin-top: 4px }
+summary { display: flex; list-style: none; align-items: center; justify-content: space-between; gap: 14px; min-height: 44px; font-weight: 550 }
+summary::-webkit-details-marker { display: none }
+.install-note { max-width: 30em; margin: 18px 0; padding: 12px 16px; background: #f3f1ed; border-radius: 10px; text-align: left; font-size: 14px; color: var(--ink2) }
+.install-note strong { color: var(--ink); font-size: 15px }
+.install-note p { margin-top: 4px }
+.verify { max-width: 470px }
+.verify summary { width: fit-content; font-size: 14px; gap: 9px }
+.verify summary::after, .faq summary::after { content: ""; flex: 0 0 auto; width: 7px; height: 7px; margin-right: 5px; transform: translateY(-2px) rotate(45deg); border: solid var(--ink2); border-width: 0 1.5px 1.5px 0 }
+.verify[open] summary::after, .faq [open] summary::after { transform: translateY(2px) rotate(-135deg) }
+.verify p, .hash { font-size: 14px; color: var(--ink2) }
+.hash { display: flex; justify-content: space-between; align-items: center; margin-top: 8px; color: var(--ink); font-weight: 600 }
+.hash button { text-decoration: underline; text-underline-offset: .25em; min-width: 44px; min-height: 44px }
+code { font: 13px/1.55 ui-monospace, monospace; overflow-wrap: anywhere; user-select: all }
+.hash + code { display: block; padding: 10px 14px; background: white; border: 1px solid var(--line); border-radius: 7px }
+#copy-state:not(:empty) { margin-top: 12px }
+.other { margin-top: 26px; color: var(--ink2); font-size: 14px }
+.other a { padding: 10px 5px }
+.row { display: grid; grid-template-columns: 29% minmax(0,1fr); border-top: 1px solid var(--line); padding-block: 46px }
+h2 { font-size: 26px; letter-spacing: .05em }
+h3 { font-size: 17px; font-weight: 600 }
+ul { padding-inline-start: 1.15em }
+ul li { overflow-wrap: anywhere }
+ul li + li { margin-top: 7px }
+ol { counter-reset: step; padding: 0; list-style: none }
+ol li { position: relative; padding-left: 55px }
+ol li::before { counter-increment: step; content: counter(step,decimal-leading-zero); position: absolute; left: 0; font: italic 24px/1 Georgia, serif; color: var(--ink2) }
+ol li + li { margin-top: 27px }
+.row p, .document p { text-wrap: pretty; margin-top: 6px; color: var(--ink2); line-height: 1.85 }
+.faq details + details { border-top: 1px solid var(--line) }
+.faq summary { padding-block: 17px; font-size: 17px }
+.faq details:first-child summary { padding-top: 0 }
+.faq p { margin: 0 0 22px }
+footer { padding-block: 23px 34px; border-top: 1px solid var(--line); color: var(--ink2) }
+footer span { margin-right: auto }
+.message, .document { width: min(100% - 48px, 700px); margin: 0 auto; padding-block: 65px 100px }
+.message { text-align: center; padding-top: 16vh }
+.message h1, .document h1 { font-size: clamp(26px, 4vw, 36px); margin-block: 23px }
+.message p + p, .document p + p { margin-top: 15px }
+.message p { line-height: 1.9; color: var(--ink2) }
+.document h2 { font-size: 21px; margin: 32px 0 11px }
+@media (max-width: 900px) {
+  .wrap { width: calc(100% - 56px) }
+  .intro { gap: 3%; grid-template-columns: minmax(0,1.15fr) minmax(0,1fr) }
+  .scan summary { padding-inline: 18px }
+  .primary { padding-inline: 30px }
+}
+@media (max-width: 740px) {
+  .wrap { width: calc(100% - 42px) }
+  nav { min-height: 66px; gap: 16px }
+  .brand { font-size: 27px; gap: 7px }
+  .brand img { width: 32px; height: 32px }
+  .intro { display: flex; flex-direction: column; gap: 40px; padding-block: 42px }
+  .intro > div { width: 100%; text-align: center }
+  .intro h1 { font-size: clamp(34px, 9.8vw, 48px) }
+  .lead { margin: 12px auto 27px }
+  .scan { display: none }
+  .actions, .eyebrow { justify-content: center }
+  .primary { width: min(100%, 315px) }
+  .other { margin-top: 16px }
+  .install-note, .verify, .verify summary, #status { margin-inline: auto }
+  .verify p, .verify code { text-align: left }
+  figure { width: min(78%, 310px) }
+  figcaption { font-size: 13px; margin-top: 14px }
+  .row { display: block; padding-block: 30px }
+  .row h2 { font-size: 22px; margin-bottom: 20px }
+  ol li { padding-left: 42px }
+  .row p, .row li { font-size: 15px }
+  .faq summary { font-size: 16px }
+  footer { gap: 8px 18px; font-size: 13px }
+}
+@media (max-width: 355px) {
+  .wrap { width: calc(100% - 32px) }
+  .brand { font-size: 24px }
+  nav { gap: 12px; font-size: 13px }
+  .lead { font-size: 15px }
+  .other { font-size: 13px }
+}

@@ -118,8 +118,11 @@
 <link rel="icon" href="assets/favicon.ico" sizes="any"/>
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png"/>
 <link rel="apple-touch-icon" href="assets/favicon-180.png"/>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@500;600;700;900&family=Source+Code+Pro:wght@400;500&family=Zhi+Mang+Xing&family=Liu+Jian+Mao+Cao&display=swap"/>
+<link rel="preload" href="assets/home-brush.woff2" as="font" type="font/woff2" crossorigin/>
+<script defer src="assets/android-release.js"></script>
 <style>
+  @font-face{font-family:"Zhi Mang Xing";font-display:swap;src:url("assets/home-brush.woff2") format("woff2");}
+  @font-face{font-family:"Home Serif";font-display:swap;src:url("assets/home-serif.woff2") format("woff2");font-weight:600 700;}
   :root{
     --paper:#FAFAFA;
     --ink:#1F1F1F; --ink2:#5C5C5C; --ink3:#717171;
@@ -129,7 +132,7 @@
     /* 泥金只表示「会员」（web-palette §1.3）：只做描边与图形，不做白底上的小字（3.75 不过 AA）。 */
     --cx-member:#A97C22; --cx-member-soft:#F6F2E9;
     --sans:"Inter","PingFang SC","Noto Sans SC",system-ui,sans-serif;
-    --serif:"Noto Serif SC","Songti SC",serif;
+    --serif:"Home Serif","Noto Serif SC","Songti SC",serif;
     --mono:"Source Code Pro",ui-monospace,Menlo,monospace;
   }
   *{box-sizing:border-box;margin:0;padding:0;}
@@ -221,6 +224,8 @@
   .badge .bt{text-align:left;line-height:1.15;display:flex;flex-direction:column;gap:3px;}
   .badge .bt .s{font-size:11px;color:var(--ink3);}
   .badge .bt .l{font-size:17px;font-weight:600;color:var(--ink);letter-spacing:.3px;}
+  [hidden]{display:none!important;}
+  .apk-badge{gap:13px;}
   .weblink{margin-top:20px;font-size:14px;color:var(--ink2);}
   .weblink a{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-left:8px;padding:0 18px;border:1px solid rgba(0,0,0,.42);border-radius:999px;font-size:15px;font-weight:600;color:var(--ink);background:rgba(255,255,255,.6);transition:border-color .15s;}
   .weblink a,.weblink a:hover{text-decoration:none;}
@@ -357,6 +362,10 @@
           <svg width="24" height="24" viewBox="0 0 24 24"><path d="M4 3.5 13.5 12 4 20.5c-.3-.2-.5-.6-.5-1V4.5c0-.4.2-.8.5-1Z" fill="#3BCCFF"/><path d="M16.5 9 13.5 12l3 3 3.2-1.8c.5-.3.5-1.1 0-1.4L16.5 9Z" fill="#48FF48"/><path d="M4 3.5c.3-.2.7-.2 1.1 0L16.5 9l-3 3L4 3.5Z" fill="#FFD400"/><path d="M13.5 12l3 3L5.1 20.5c-.4.2-.8.2-1.1 0L13.5 12Z" fill="#FF3333"/></svg>
           <span class="bt"><span class="s">Android</span><span class="l">Google Play 下载</span></span>
         </a>
+        <a class="badge apk-badge" href="/android" data-direct hidden>
+          <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>
+          <span class="bt"><span class="s">Android · APK</span><span class="l">官网版下载</span></span>
+        </a>
       </div>
       <p class="weblink">不想安装？<a href="https://app.chanxilu.com">打开网页版 <span aria-hidden="true">→</span></a></p>
       <p class="hint">原文永久免费 · 不登录也能读</p>
@@ -389,7 +398,7 @@
       <div class="fcard mcard"><span class="mchip"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8l3.5 2.5L12 5l4.5 5.5L20 8l-1.5 9h-13L4 8Z"/></svg>会员</span><div class="fi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg></div><h3>合集内搜索</h3><p>搜遍正文与缠师回复，点结果直达原文出处。</p></div>
     </div>
     <div class="mprice">
-      <p>在 App 内订阅，按月自动续期，可随时取消；价格以 App Store / Google Play 显示为准。<br/>合集前 5 篇可免费试听、试看行情图，不登录也可以。<br/>下载 App 或开通会员遇到困难？<a href="/support#contact">联系客服</a>。</p>
+      <p>在 App Store 或 Google Play 订阅，按月自动续期，可随时取消，价格以商店显示为准。<br/>合集前 5 篇可免费试听、试看行情图，不登录也可以。<br/>下载 App 或开通会员遇到困难？<a href="/support#contact">联系客服</a>。</p>
     </div>
     <p class="mnote">行情图上的结构为算法划分，非缠师原图；本应用只做阅读工具与历史资料整理，不构成投资建议。</p>
   </div></section>
@@ -411,7 +420,7 @@
       </div>
       <div class="fcard">
         <dt>在哪里下载？</dt>
-        <dd>iPhone 在 App Store、Android 手机在 Google Play 搜索「缠习录」，或者用本页的下载按钮。</dd>
+        <dd>iPhone 在 App Store、Android 手机在 Google Play 搜索「缠习录」，或者用本页的下载按钮。<span data-direct hidden>安卓手机还可以<a href="/android">下载官网版 APK</a>。</span></dd>
       </div>
       <div class="fcard">
         <dt>缠习录提供投资建议吗？</dt>
