@@ -14,7 +14,17 @@
 
 ## 在哪里下载？
 
-iPhone 在 App Store、Android 手机在 Google Play 搜索「缠习录」，或者用下面的链接。
+iPhone 在 App Store、Android 手机在 Google Play 搜索「缠习录」，或者用下面的链接。两个商店里的缠习录都只在海外地区上架。不想安装的话，可以直接打开网页版；Android 手机也可以在官网版下载页下载安装包。
+
+## 中国大陆能用吗？
+
+能用，办法有三种：
+
+- 网页版 https://app.chanxilu.com ：不用安装，电脑和手机的浏览器都能打开，用邮箱登录后同步阅读进度。
+- iPhone 和 iPad：缠习录只在海外地区的 App Store 上架。注册一个海外地区的 Apple 账户，在 App Store 登录后搜索「缠习录」下载安装。
+- Android 手机：在 https://chanxilu.com/android 下载官网版安装包。
+
+缠习录的服务器在海外，如果访问不稳定，可以换个网络，或者稍后再试。
 
 ## 缠习录提供投资建议吗？
 
@@ -24,4 +34,6 @@ iPhone 在 App Store、Android 手机在 Google Play 搜索「缠习录」，或
 
 - [App Store](https://apps.apple.com/app/id6809664630)
 - [Google Play](https://play.google.com/store/apps/details?id=com.chanxilu.chanxilu)
+- [网页版](https://app.chanxilu.com)
+- [Android 官网版下载页](https://chanxilu.com/android)
 - [chzhshch.blog](https://chzhshch.blog)
