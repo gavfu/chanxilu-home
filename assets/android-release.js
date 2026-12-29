@@ -85,7 +85,7 @@
       byId("download-label").textContent = isUpgrade() ? "下载更新" : "下载 APK";
       byId("install-title").textContent = isUpgrade() ? "无需卸载，保留阅读进度和设置" : "已有官网版？无需卸载";
       byId("install-next").textContent = isUpgrade()
-        ? "下载后打开 APK，确认应用名为「缠习录·官网版」，在系统提示中选择「更新」。"
+        ? "下载后打开 APK，确认应用名为「缠习录官网版」（旧版显示为「缠习录·官网版」），在系统提示中选择「更新」。"
         : "下载后打开 APK，选择「更新」，保留阅读进度和设置。";
       byId("install-help").hidden = !isUpgrade();
       byId("version").textContent = value.version;
